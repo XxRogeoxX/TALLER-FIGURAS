@@ -1,19 +1,27 @@
 package com.krakedev.figura;
-
 public class Cuadrado {
 
-	public double lado;
-	
-	public double calcularArea() {
-	    double area = lado * lado;
-	    return area;
-	}
+    private double lado;
 
-	public double calcularPerimetro() {
-	    double perimetro = 4 * lado;
-	    return perimetro;
-	}
+    // Getter
+    public double getLado() {
+        return lado;
+    }
 
-	
+    // Setter
+    public void setLado(double lado) {
+        this.lado = lado;
+    }
+
+    public double calcularArea() {
+        double area = lado * lado;
+        return area;
+    }
+
+    public double calcularPerimetro() {
+        double perimetro = 4 * lado;
+        return perimetro;
+    }
+
 }
 

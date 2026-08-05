@@ -1,7 +1,13 @@
 package com.krakedev.figura;
+
 public class Cuadrado {
 
     private double lado;
+
+    // Constructor con parámetros
+    public Cuadrado(double lado) {
+        this.lado = lado;
+    }
 
     // Getter
     public double getLado() {
@@ -24,4 +30,3 @@ public class Cuadrado {
     }
 
 }
-
